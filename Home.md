@@ -1,12 +1,15 @@
 
 # Guides
-installing abapgit
-uninstalling abapgit
+* [Installing abapGit](https://github.com/larshp/abapGit/wiki/Installing-abapGit)
+* [Uninstalling abapGit](https://github.com/larshp/abapGit/wiki/Uninstalling-abapGit)
 
-installing a repository into your system
-uninstalling a repository
+&nbsp;
+* [Installing a repository](https://github.com/larshp/abapGit/wiki/Installing-a-repository)
+* [Uninstalling a repository](https://github.com/larshp/abapGit/wiki/Uninstalling-a-repository)
 
-your first abapgit project
+&nbsp;
+
+* [Your first abapGit project](https://github.com/larshp/abapGit/wiki/Your-first-abapGit-project)
 
 # FAQ
 For questions/comments/bugs/feature requests/wishes please create an [issue](https://github.com/larshp/abapGit/issues)
