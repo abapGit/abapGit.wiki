@@ -21,16 +21,7 @@ Also see blogs
 * http://scn.sap.com/people/jens.gleichmann/blog/2008/10/31/calling-webservices-from-abap-via-httpsssl-with-pfx-certificates
 * http://scn.sap.com/people/thomas.jung/blog/2004/11/17/bsp-a-developers-journal-part-xiv--consuming-webservices-with-abap
 
-![test!](strust.png)
-
-bar
-
-![test!](img/strust.png)
-
-foo
-
-![test!](../img/strust.png)
-
+![STRUST!](img/strust.png)
 
 ## Done ##
 Run report
