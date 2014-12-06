@@ -23,5 +23,14 @@ Also see blogs
 
 ![test!](strust.png)
 
+bar
+
+![test!](img/strust.png)
+
+foo
+
+![test!](../img/strust.png)
+
+
 ## Done ##
 Run report
