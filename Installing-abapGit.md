@@ -14,7 +14,7 @@ Copy the ABAP into new report via SE38 or SE80
 4. Do the same for the next certificate in the tree
 
 ##### Then continue here #####
-1. Install the certificates in STRUST under "SSL System Client SSL Client (Standard)"
+1. Install the certificates in STRUST under "SSL System Client SSL Client (Anonymous)"
 2. Restart ICM using transaction SMICM (NetWeaver Release 7.01 or lower)
 
 Also see blogs
