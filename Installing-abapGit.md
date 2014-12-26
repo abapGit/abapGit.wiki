@@ -1,5 +1,5 @@
 ## ABAP Report ##
-Copy the ABAP into new report via SE38 or SE80
+Copy the [ABAP code](https://raw.githubusercontent.com/larshp/abapGit/master/zabapgit.abap) into new report via SE38 or SE80
 
 ## STRUST/SSL setup ##
 

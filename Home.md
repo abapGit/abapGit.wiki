@@ -5,11 +5,13 @@
 
 &nbsp;
 * [Installing a repository](https://github.com/larshp/abapGit/wiki/Installing-a-repository)
+* [Keeping code up to date](https://github.com/larshp/abapGit/wiki/Keeping-code-up-to-date)
 * [Uninstalling a repository](https://github.com/larshp/abapGit/wiki/Uninstalling-a-repository)
 
 &nbsp;
 
 * [Your first abapGit project](https://github.com/larshp/abapGit/wiki/Your-first-abapGit-project)
+* [Contributing to a project](https://github.com/larshp/abapGit/wiki/Contributing-to-a-project)
 
 # FAQ
 For questions/comments/bugs/feature requests/wishes please create an [issue](https://github.com/larshp/abapGit/issues)
