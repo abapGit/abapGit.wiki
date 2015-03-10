@@ -11,6 +11,7 @@
 &nbsp;
 
 * [Your first abapGit project](https://github.com/larshp/abapGit/wiki/Your-first-abapGit-project)
+* [Moving existing package contents into git](https://github.com/larshp/abapGit/wiki/Existing-package)
 * [Contributing to a project](https://github.com/larshp/abapGit/wiki/Contributing-to-a-project)
 
 # FAQ
