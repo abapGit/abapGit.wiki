@@ -3,7 +3,7 @@ Copy the [ABAP code](https://raw.githubusercontent.com/larshp/abapGit/master/zab
 
 To use the online feature, SSL must be setup. Offline projects will work behind firewalls and without SSL.
 
-## STRUST/SSL setup ##
+## STRUST/SSL setup(online projects only) ##
 
 ##### Option a) #####
 1. Goto github, find the certificate that it is using
