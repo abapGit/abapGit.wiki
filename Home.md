@@ -16,7 +16,7 @@
 
 # Supported object types
 
-[Supported object types]
+[Supported object types](https://github.com/larshp/abapGit/wiki/Supported-object-types)
 
 # FAQ
 For questions/comments/bugs/feature requests/wishes please create an [issue](https://github.com/larshp/abapGit/issues)
