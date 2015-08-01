@@ -5,12 +5,12 @@ CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
 ENQU | Lock Object | Yes
-FORM | SAPscript form | #39
+FORM | SAPscript form | [#39](https://github.com/larshp/abapGit/issues/39)
 FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
-IAMU | Language-Independent IAC Binary Data | #81
-IARP | Parameters of IAC Language Resource | #82
-IATU | Language-Independent IAC Templates | #83
-IWPR | Gateway Business Suite Enablement - Service Builder Project | #75
+IAMU | Language-Independent IAC Binary Data | [#81](https://github.com/larshp/abapGit/issues/81)
+IARP | Parameters of IAC Language Resource | [#82](https://github.com/larshp/abapGit/issues/82)
+IATU | Language-Independent IAC Templates | [#83](https://github.com/larshp/abapGit/issues/83)
+IWPR | Gateway Business Suite Enablement - Service Builder Project | [#75](https://github.com/larshp/abapGit/issues/75)
 MSAG | Message Class | Yes
 NROB | Number Range Objects | Yes
 PARA | SPA/GPA Parameters | Yes
