@@ -1,5 +1,5 @@
 
-Object Type   | Description   | Supported
+Type   | Description   | Supported
 ------------- | :------------ | ------------:
 CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
