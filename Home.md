@@ -14,5 +14,9 @@
 * [Moving existing package contents into git](https://github.com/larshp/abapGit/wiki/Moving-existing-package-contents-into-git)
 * [Contributing to a project](https://github.com/larshp/abapGit/wiki/Contributing-to-a-project)
 
+# Supported object types
+
+[Supported object types]
+
 # FAQ
 For questions/comments/bugs/feature requests/wishes please create an [issue](https://github.com/larshp/abapGit/issues)
