@@ -5,7 +5,7 @@ CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
 ENQU | Lock Object | Yes
-FUGR | Function Group | Partial [#15)(https://github.com/larshp/abapGit/issues/15)
+FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
 MSAG | Message Class | Yes
 NROB | Number Range Objects | Yes
 PARA | SPA/GPA Parameters | Yes
