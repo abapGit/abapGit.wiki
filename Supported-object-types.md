@@ -1,6 +1,6 @@
 
 Object Type   | Description   | Supported
-------------- | ------------- | ------------:
+------------- | :------------ | ------------:
 CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
