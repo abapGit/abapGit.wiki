@@ -19,20 +19,20 @@ SHLP | Search Help | Yes
 SICF | ICF Service | Yes
 SSFO | SAP Smart Form | Yes
 SSST | SAP Smart Style | Yes
-SFPI | Form Object: Interface | #99
-SFPF | Form Object: Form | #98
-SPRX | Proxy Object | #87
-SHMA | Shared Objects: Defined Area Attributes | #85
-STYL | SAPscript style | #80
+SFPI | Form Object: Interface | [#99](https://github.com/larshp/abapGit/issues/99)
+SFPF | Form Object: Form | [#98](https://github.com/larshp/abapGit/issues/98)
+SPRX | Proxy Object | [#87](https://github.com/larshp/abapGit/issues/87)
+SHMA | Shared Objects: Defined Area Attributes | [#85](https://github.com/larshp/abapGit/issues/85)
+STYL | SAPscript style | [#80](https://github.com/larshp/abapGit/issues/80)
 SUSC | Authorization object class | Yes
 SUSO | Authorization object | Yes
 TABL | Table | Yes
 TRAN | Transaction | Yes
 TTYP | Table Type | Yes
 VIEW | View | Yes
-WAPA | BSP (Business Server Pages) Application | #12
-WDCA | Web Dynpro Application Configuration | #79
-WDCC | Web Dynpro Component Configuration | #78
-WDYA | Web Dynpro Application | #40
-WDYN | Web Dynpro Component | #100
-WEBI | Virtual End Point | #90
+WAPA | BSP (Business Server Pages) Application | [#12](https://github.com/larshp/abapGit/issues/12)
+WDCA | Web Dynpro Application Configuration | [#79](https://github.com/larshp/abapGit/issues/79)
+WDCC | Web Dynpro Component Configuration | [#78](https://github.com/larshp/abapGit/issues/78)
+WDYA | Web Dynpro Application | [#40](https://github.com/larshp/abapGit/issues/40)
+WDYN | Web Dynpro Component | [#100](https://github.com/larshp/abapGit/issues/100)
+WEBI | Virtual End Point | [#90](https://github.com/larshp/abapGit/issues/90)
