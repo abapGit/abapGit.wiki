@@ -1,6 +1,23 @@
 
-Type         | Description   | Supported
+Object Type   | Description   | Supported
 ------------- | ------------- | ------------:
-ZCL_AOC_CHECK_01 | IF in IF                                        | 35  s
-ZCL_AOC_CHECK_02 | EXIT outside of loop                            | 21  s
-ZCL_AOC_CHECK_03 | TRY without CATCH                               | 22  s
+CLAS | Class (ABAP Objects) | Yes
+DOMA | Domain | Yes
+DTEL | Data Element | Yes
+ENQU | Lock Object | Yes
+FUGR | Function Group | Yes
+MSAG | Message Class | Yes
+NROB | Number Range Objects | Yes
+PARA | SPA/GPA Parameters | Yes
+PROG | Program | Yes
+SHLP | Search Help | Yes
+SICF | ICF Service | Yes
+SSFO | SAP Smart Form | Yes
+SSST | SAP Smart Style | Yes
+SUSC | Authorization object class | Yes
+SUSO | Authorization object | Yes
+TABL | Table | Yes
+TRAN | Transaction | Yes
+TTYP | Table Type | Yes
+VIEW | View | Yes
+
