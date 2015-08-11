@@ -33,6 +33,6 @@ VIEW | View | Yes
 WAPA | BSP (Business Server Pages) Application | [#12](https://github.com/larshp/abapGit/issues/12)
 WDCA | Web Dynpro Application Configuration | [#79](https://github.com/larshp/abapGit/issues/79)
 WDCC | Web Dynpro Component Configuration | [#78](https://github.com/larshp/abapGit/issues/78)
-WDYA | Web Dynpro Application | [#40](https://github.com/larshp/abapGit/issues/40)
+WDYA | Web Dynpro Application | Yes
 WDYN | Web Dynpro Component | Yes
 WEBI | Virtual End Point | [#90](https://github.com/larshp/abapGit/issues/90)
