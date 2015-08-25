@@ -12,6 +12,7 @@ IAMU | Language-Independent IAC Binary Data | [#81](https://github.com/larshp/ab
 IARP | Parameters of IAC Language Resource | [#82](https://github.com/larshp/abapGit/issues/82)
 IATU | Language-Independent IAC Templates | [#83](https://github.com/larshp/abapGit/issues/83)
 IWPR | Gateway Business Suite Enablement - Service Builder Project | [#75](https://github.com/larshp/abapGit/issues/75)
+LPDC | Launchpad short texts | [#107](https://github.com/larshp/abapGit/issues/107)
 MSAG | Message Class | Yes
 NROB | Number Range Objects | Yes
 PARA | SPA/GPA Parameters | Yes
