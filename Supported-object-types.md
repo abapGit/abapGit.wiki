@@ -28,6 +28,7 @@ STYL | SAPscript style | [#80](https://github.com/larshp/abapGit/issues/80)
 SUSC | Authorization object class | Yes
 SUSO | Authorization object | Yes
 TABL | Table | Yes
+TOBJ | Definition of a Maintenance and Transport Object | [#106](https://github.com/larshp/abapGit/issues/106)
 TRAN | Transaction | Yes
 TTYP | Table Type | Yes
 VIEW | View | Yes
