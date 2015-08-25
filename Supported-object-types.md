@@ -4,6 +4,7 @@ Type   | Description   | Supported
 CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
+ECTD | eCATT Test Data Container | [#105](https://github.com/larshp/abapGit/issues/105)
 ENQU | Lock Object | Yes
 FORM | SAPscript form | [#39](https://github.com/larshp/abapGit/issues/39)
 FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
