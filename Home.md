@@ -6,6 +6,7 @@
 &nbsp;
 * [Installing a repository](https://github.com/larshp/abapGit/wiki/Installing-a-repository)
 * [Keeping code up to date](https://github.com/larshp/abapGit/wiki/Keeping-code-up-to-date)
+* [Installing a repository offline]https://github.com/larshp/abapGit/wiki/Installing-a-repository-offline
 * [Uninstalling a repository](https://github.com/larshp/abapGit/wiki/Uninstalling-a-repository)
 
 &nbsp;
