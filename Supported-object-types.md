@@ -33,7 +33,7 @@ TABL | Table | Yes
 TOBJ | Definition of a Maintenance and Transport Object | [#106](https://github.com/larshp/abapGit/issues/106)
 TRAN | Transaction | Yes
 TTYP | Table Type | Yes
-TYPE | Type Group | [#116](https://github.com/larshp/abapGit/issues/116)
+TYPE | Type Group | Yes
 VIEW | View | Yes
 WAPA | BSP (Business Server Pages) Application | [#12](https://github.com/larshp/abapGit/issues/12)
 WDCA | Web Dynpro Application Configuration | [#79](https://github.com/larshp/abapGit/issues/79)
