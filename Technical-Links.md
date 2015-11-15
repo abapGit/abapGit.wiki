@@ -20,10 +20,11 @@ https://github.com/git/git/blob/master/builtin/receive-pack.c
 
 http://stefan.saasen.me/articles/git-clone-in-haskell-from-the-bottom-up/ 
 
+```bash
 set GIT_CURL_VERBOSE=1
 $env:GIT_CURL_VERBOSE=1
 $env:GIT_TRACE=1
 git config --global http.proxy %HTTP_PROXY%
 git config --global --unset http.proxy
 git config --global http.sslVerify false
-
+```
