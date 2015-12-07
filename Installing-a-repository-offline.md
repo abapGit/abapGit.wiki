@@ -9,7 +9,7 @@
 On github there is a link to download repository contents as zip:
 ![download!](img/download_zip.png)
 
-5: Click "Import ZIP"
+5: Click "Import ZIP" in abapGit
 
 6: Choose downloaded file
 
