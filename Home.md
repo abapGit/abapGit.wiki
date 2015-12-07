@@ -20,6 +20,7 @@ Requires SSL setup and access to the internet from the SAP system. This is the e
 No SSL or internet access required, will work if the SAP system is behind a firewall.
 
 * [Installing a repository offline](https://github.com/larshp/abapGit/wiki/Installing-a-repository-offline)
+* [Exporting code to repository]
 
 # Supported object types
 
