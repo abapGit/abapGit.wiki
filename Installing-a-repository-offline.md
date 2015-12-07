@@ -6,6 +6,8 @@
 
 4: Download the zip archive containing the git files, eg. https://github.com/larshp/abapOpenChecks/archive/master.zip
 
+![download!](img/download_zip.png)
+
 5: Click "Import ZIP"
 
 6: Choose downloaded file
