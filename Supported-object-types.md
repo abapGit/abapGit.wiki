@@ -41,3 +41,4 @@ WDCC | Web Dynpro Component Configuration | [#78](https://github.com/larshp/abap
 WDYA | Web Dynpro Application | Yes
 WDYN | Web Dynpro Component | Yes
 WEBI | Virtual End Point | [#90](https://github.com/larshp/abapGit/issues/90)
+AUTH | Authorization Check Fields | [#139](https://github.com/larshp/abapGit/issues/139)
