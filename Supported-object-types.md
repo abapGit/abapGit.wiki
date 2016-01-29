@@ -19,6 +19,7 @@ MSAG | Message Class | Yes
 NROB | Number Range Objects | Yes
 PARA | SPA/GPA Parameters | Yes
 PROG | Program | Yes
+SFBF | Business Function + Assignment | [#141](https://github.com/larshp/abapGit/issues/141)
 SHLP | Search Help | Yes
 SICF | ICF Service | Yes
 SSFO | SAP Smart Form | Yes
