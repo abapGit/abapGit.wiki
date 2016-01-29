@@ -1,6 +1,7 @@
 
 Type   | Description   | Supported
 ------------- | :------------ | ------------:
+ACID | Checkpoint Group | [#144](https://github.com/larshp/abapGit/issues/144)
 AUTH | Authorization Check Fields | Yes
 CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
