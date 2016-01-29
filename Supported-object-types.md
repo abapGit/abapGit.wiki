@@ -21,6 +21,7 @@ PARA | SPA/GPA Parameters | Yes
 PROG | Program | Yes
 SFBF | Business Function + Assignment | [#141](https://github.com/larshp/abapGit/issues/141)
 SFBS | Business Function Set + Assignment | [#142](https://github.com/larshp/abapGit/issues/142)
+SFSW | Switch + Assignment of Objects to the Switch | [#143](https://github.com/larshp/abapGit/issues/143)
 SHLP | Search Help | Yes
 SICF | ICF Service | Yes
 SSFO | SAP Smart Form | Yes
