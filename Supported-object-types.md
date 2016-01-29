@@ -1,7 +1,7 @@
 
 Type   | Description   | Supported
 ------------- | :------------ | ------------:
-AUTH | Authorization Check Fields | [#139](https://github.com/larshp/abapGit/issues/139)
+AUTH | Authorization Check Fields | Yes
 CLAS | Class (ABAP Objects) | Yes
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
