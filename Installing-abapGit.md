@@ -19,7 +19,7 @@ To use the online feature, SSL must be setup. Offline projects will work behind 
 1. Install the certificates in STRUST under "SSL System Client SSL Client (Anonymous)"
 2. Restart ICM using transaction SMICM (NetWeaver Release 7.01 or lower)
 
-Report [ZABAPGIT_TEST_SSL](https://github.com/larshp/abapGit/blob/master/extra/zabapgit_test_ssl.abap) can be used to verify that the connection works.
+Report [ZABAPGIT_TEST_SSL](https://github.com/larshp/abapGit/wiki/ZABAPGIT_TEST_SSL) can be used to verify that the connection works.
 
 Also see blogs
 * http://scn.sap.com/people/jens.gleichmann/blog/2008/10/31/calling-webservices-from-abap-via-httpsssl-with-pfx-certificates
