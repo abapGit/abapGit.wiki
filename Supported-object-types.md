@@ -4,8 +4,8 @@ Type   | Description   | Supported
 ACID | Checkpoint Group | Yes
 AUTH | Authorization Check Fields | Yes
 CLAS | Class (ABAP Objects) | Yes
-CMOD | Customer enhancement projects | #151
-DOCV | Documentation (Independent) | #152
+CMOD | Customer enhancement projects | [#151](https://github.com/larshp/abapGit/issues/151)
+DOCV | Documentation (Independent) | [#152](https://github.com/larshp/abapGit/issues/152)
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
 ECTD | eCATT Test Data Container | [#105](https://github.com/larshp/abapGit/issues/105)
@@ -21,15 +21,15 @@ LPDC | Launchpad short texts | [#107](https://github.com/larshp/abapGit/issues/1
 MSAG | Message Class | Yes
 NROB | Number Range Objects | Yes
 PARA | SPA/GPA Parameters | Yes
-PDTS | Standard Task | #153
-PDWS | Workflow templates | #154
+PDTS | Standard Task | [#153](https://github.com/larshp/abapGit/issues/153)
+PDWS | Workflow templates | [#154](https://github.com/larshp/abapGit/issues/154)
 PROG | Program | Yes
 SFBF | Business Function + Assignment | [#141](https://github.com/larshp/abapGit/issues/141)
 SFBS | Business Function Set + Assignment | [#142](https://github.com/larshp/abapGit/issues/142)
 SFSW | Switch + Assignment of Objects to the Switch | [#143](https://github.com/larshp/abapGit/issues/143)
 SHLP | Search Help | Yes
 SICF | ICF Service | Yes
-SRFC | RFC Service | #155
+SRFC | RFC Service | [#155](https://github.com/larshp/abapGit/issues/155)
 SSFO | SAP Smart Form | Yes
 SSST | SAP Smart Style | Yes
 SFPI | Form Object: Interface | [#99](https://github.com/larshp/abapGit/issues/99)
@@ -39,7 +39,7 @@ SHMA | Shared Objects: Defined Area Attributes | [#85](https://github.com/larshp
 STYL | SAPscript style | [#80](https://github.com/larshp/abapGit/issues/80)
 SUSC | Authorization object class | Yes
 SUSO | Authorization object | Yes
-SXCI | Business Add-Ins - Implementations | #156
+SXCI | Business Add-Ins - Implementations | [#156](https://github.com/larshp/abapGit/issues/156)
 TABL | Table | Yes
 TOBJ | Definition of a Maintenance and Transport Object | [#106](https://github.com/larshp/abapGit/issues/106)
 TRAN | Transaction | Yes
