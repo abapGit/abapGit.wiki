@@ -14,7 +14,7 @@ ENQU | Lock Object | Yes
 FORM | SAPscript form | [#39](https://github.com/larshp/abapGit/issues/39)
 FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
 IAMU | Language-Independent IAC Binary Data | [#81](https://github.com/larshp/abapGit/issues/81)
-IARP | Parameters of IAC Language Resource | [#82](https://github.com/larshp/abapGit/issues/82)
+IARP | Parameters of IAC Language Resource | Yes
 IASP | Parameters of an IAC service | [#160](https://github.com/larshp/abapGit/issues/160)
 IATU | Language-Independent IAC Templates | [#83](https://github.com/larshp/abapGit/issues/83)
 IWPR | Gateway Business Suite Enablement - Service Builder Project | [#75](https://github.com/larshp/abapGit/issues/75)
