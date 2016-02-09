@@ -15,7 +15,7 @@ FORM | SAPscript form | [#39](https://github.com/larshp/abapGit/issues/39)
 FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
 IAMU | Language-Independent IAC Binary Data | [#81](https://github.com/larshp/abapGit/issues/81)
 IARP | Parameters of IAC Language Resource | Yes
-IASP | Parameters of an IAC service | [#160](https://github.com/larshp/abapGit/issues/160)
+IASP | Parameters of an IAC service | Yes
 IATU | Language-Independent IAC Templates | [#83](https://github.com/larshp/abapGit/issues/83)
 IWPR | Gateway Business Suite Enablement - Service Builder Project | [#75](https://github.com/larshp/abapGit/issues/75)
 LPDC | Launchpad short texts | [#107](https://github.com/larshp/abapGit/issues/107)
