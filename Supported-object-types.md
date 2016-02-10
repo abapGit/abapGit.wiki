@@ -30,6 +30,7 @@ SFBS | Business Function Set + Assignment | [#142](https://github.com/larshp/aba
 SFSW | Switch + Assignment of Objects to the Switch | [#143](https://github.com/larshp/abapGit/issues/143)
 SHLP | Search Help | Yes
 SICF | ICF Service | Yes
+SPLO | Format Types | [#161](https://github.com/larshp/abapGit/issues/161)
 SRFC | RFC Service | [#155](https://github.com/larshp/abapGit/issues/155)
 SSFO | SAP Smart Form | Yes
 SSST | SAP Smart Style | Yes
