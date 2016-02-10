@@ -1,6 +1,6 @@
 
 Type   | Description   | Supported
-------------- | :------------ | ------------:
+:------------ | :------------ | ------------:
 ACID | Checkpoint Group | Yes
 AUTH | Authorization Check Fields | Yes
 CLAS | Class (ABAP Objects) | Yes
