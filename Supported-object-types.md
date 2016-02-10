@@ -8,6 +8,7 @@ CMOD | Customer enhancement projects | [#151](https://github.com/larshp/abapGit/
 DOCV | Documentation (Independent) | [#152](https://github.com/larshp/abapGit/issues/152)
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
+ECAT | eCATT Test Script | [#163](https://github.com/larshp/abapGit/issues/163)
 ECTD | eCATT Test Data Container | [#105](https://github.com/larshp/abapGit/issues/105)
 ENHO | Enhancement Implementation | Partial [#113](https://github.com/larshp/abapGit/issues/113) 
 ENQU | Lock Object | Yes
