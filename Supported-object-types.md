@@ -3,7 +3,7 @@ Type   | Description   | Supported
 :------------ | :------------ | ------------:
 ACID | Checkpoint Group | Yes
 AUTH | Authorization Check Fields | Yes
-BOBF | BOPF: Business Object Model | [Plugin](https://github.com/mrsimpson/SAPLink-Plugins) [#165](https://github.com/larshp/abapGit/issues/165)
+BOBF | BOPF: Business Object Model | [Plugin](https://github.com/mrsimpson/SAPLink-Plugins)
 CLAS | Class (ABAP Objects) | Yes
 CMOD | Customer enhancement projects | [#151](https://github.com/larshp/abapGit/issues/151)
 DOCV | Documentation (Independent) | [#152](https://github.com/larshp/abapGit/issues/152)
