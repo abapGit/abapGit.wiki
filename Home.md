@@ -1,6 +1,7 @@
 
 # Guides
 * [Installing abapGit](https://github.com/larshp/abapGit/wiki/Installing-abapGit)
+* [Updating abapGit](https://github.com/larshp/abapGit/wiki/Updating-abapGit)
 * [Uninstalling abapGit](https://github.com/larshp/abapGit/wiki/Uninstalling-abapGit)
 
 ### Online Projects ###
