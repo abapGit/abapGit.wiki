@@ -4,7 +4,7 @@ Make sure you have the latest version of abapGit installed, see https://github.c
 
 Submit an issue to the maintainer of the repository requesting to update to latest version of abapGit serialized files.
 
-Or alternatively install an old version of abapGit to allow for installing the files
+Or alternatively install an old version of abapGit to allow for installing the files, see next section "For maintainers"
 
 ### For maintainers
 
