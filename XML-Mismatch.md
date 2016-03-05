@@ -2,7 +2,7 @@
 ### For end-users
 Make sure you have the latest version of abapGit installed, see https://github.com/larshp/abapGit/wiki/Updating-abapGit, after updating try again.
 
-If the error persists, submit an issue to the maintainer of the repository requesting to update to latest version of abapGit serialized files.
+If the error persists, submit an issue to the maintainer of the repository requesting to update to latest version of abapGit serialized files pointing to the guide below.
 
 Or alternatively install an old version of abapGit to allow for installing the files, see next section "For maintainers"
 
