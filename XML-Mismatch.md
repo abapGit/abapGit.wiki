@@ -21,8 +21,6 @@ The steps are:
 
 This will overwrite the files in the repository to have the latest format, compatible with the newest abapGit release.
 
-Version overview
-
 | abapGit       | Download | XML Serialization |
 | :------------- |:------------- |:-------------| 
 | v0.001 to current | [Link](https://raw.githubusercontent.com/larshp/abapGit/master/zabapgit.prog.abap) | v0.2-alpha |
