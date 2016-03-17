@@ -23,4 +23,4 @@ This will overwrite the files in the repository to have the latest format, compa
 
 | abapGit       | Download | XML Serialization |
 | :------------- |:------------- |:-------------| 
-| v0.001 to current | [Link](https://raw.githubusercontent.com/larshp/abapGit/master/zabapgit.prog.abap) | v0.2-alpha |
+| v0.0.0 to v0.113.0 | [Link](https://github.com/larshp/abapGit/blob/v0.113.0/zabapgit.prog.abap) | v0.2-alpha |
