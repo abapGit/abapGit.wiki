@@ -27,9 +27,9 @@ PARA | SPA/GPA Parameters | Yes
 PDTS | Standard Task | [#153](https://github.com/larshp/abapGit/issues/153)
 PDWS | Workflow templates | [#154](https://github.com/larshp/abapGit/issues/154)
 PROG | Program | Yes
-SFBF | Business Function + Assignment | [#141](https://github.com/larshp/abapGit/issues/141)
-SFBS | Business Function Set + Assignment | [#142](https://github.com/larshp/abapGit/issues/142)
-SFSW | Switch + Assignment of Objects to the Switch | [#143](https://github.com/larshp/abapGit/issues/143)
+SFBF | Business Function + Assignment | Yes
+SFBS | Business Function Set + Assignment | Yes
+SFSW | Switch + Assignment of Objects to the Switch | Yes
 SHLP | Search Help | Yes
 SICF | ICF Service | Yes
 SPLO | Format Types | Yes
@@ -49,6 +49,7 @@ TOBJ | Definition of a Maintenance and Transport Object | [#106](https://github.
 TRAN | Transaction | Yes
 TTYP | Table Type | Yes
 TYPE | Type Group | Yes
+VCLS | View cluster | Yes
 VIEW | View | Yes
 WAPA | BSP (Business Server Pages) Application | [#12](https://github.com/larshp/abapGit/issues/12)
 WDCA | Web Dynpro Application Configuration | [#79](https://github.com/larshp/abapGit/issues/79)
