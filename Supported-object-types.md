@@ -45,7 +45,7 @@ SUSC | Authorization object class | Yes
 SUSO | Authorization object | Yes
 SXCI | Business Add-Ins - Implementations | [#156](https://github.com/larshp/abapGit/issues/156)
 TABL | Table | Yes
-TOBJ | Definition of a Maintenance and Transport Object | [#106](https://github.com/larshp/abapGit/issues/106)
+TOBJ | Definition of a Maintenance and Transport Object | Yes
 TRAN | Transaction | Yes
 TTYP | Table Type | Yes
 TYPE | Type Group | Yes
