@@ -1,6 +1,6 @@
 1: Run report ZABAPGIT via SE38 or SA38
 
-2: Click "New offline project"
+2: Click "New Offline Repo"
 
 3: Enter project name eg. "abapOpenChecks", and an empty package eg. "$AOC"
 
