@@ -30,6 +30,7 @@ PROG | Program | Yes
 SFBF | Business Function + Assignment | Yes
 SFBS | Business Function Set + Assignment | Yes
 SFSW | Switch + Assignment of Objects to the Switch | Yes
+SHI3 | General structure storage: Definition of a structure | [#261](https://github.com/larshp/abapGit/issues/261)
 SHLP | Search Help | Yes
 SICF | ICF Service | Yes
 SPLO | Format Types | Yes
