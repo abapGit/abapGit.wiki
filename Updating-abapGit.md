@@ -1,4 +1,3 @@
-There are different ways to update abapGit,
 
 ### Manually
 Copy the code from https://raw.githubusercontent.com/larshp/abapGit/master/zabapgit.prog.abap into the ZABAPGIT report
