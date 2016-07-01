@@ -11,9 +11,9 @@ DOMA | Domain | Yes
 DTEL | Data Element | Yes
 ECAT | eCATT Test Script | [#163](https://github.com/larshp/abapGit/issues/163)
 ECTD | eCATT Test Data Container | [#105](https://github.com/larshp/abapGit/issues/105)
-ENHC | Composite Enhancement Implementation | [#269](https://github.com/larshp/abapGit/issues/269)
+ENHC | Composite Enhancement Implementation | Yes
 ENHO | Enhancement Implementation | Partial [#113](https://github.com/larshp/abapGit/issues/113) 
-ENHS | Enhancement Spot | [#269](https://github.com/larshp/abapGit/issues/269)
+ENHS | Enhancement Spot | Yes
 ENQU | Lock Object | Yes
 FORM | SAPscript form | [#39](https://github.com/larshp/abapGit/issues/39)
 FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
