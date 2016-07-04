@@ -62,7 +62,7 @@ WDCA | Web Dynpro Application Configuration | [#79](https://github.com/larshp/ab
 WDCC | Web Dynpro Component Configuration | [#78](https://github.com/larshp/abapGit/issues/78)
 WDYA | Web Dynpro Application | Yes
 WDYN | Web Dynpro Component | Yes
-WEBI | Virtual End Point | [#90](https://github.com/larshp/abapGit/issues/90)
+WEBI | Virtual End Point | Yes
 XSLT | Transformation | Yes
 
 Also see https://github.com/larshp/abapGit-Plugins
