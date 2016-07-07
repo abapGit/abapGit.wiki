@@ -6,7 +6,8 @@ AUTH | Authorization Check Fields | Yes
 BOBF | BOPF: Business Object Model | [Plugin](https://github.com/larshp/abapGit-Plugins)
 CLAS | Class (ABAP Objects) | Yes
 CMOD | Customer enhancement projects | [#151](https://github.com/larshp/abapGit/issues/151)
-DOCV | Documentation (Independent) | [#152](https://github.com/larshp/abapGit/issues/152)
+DOCT | General Text | Yes
+DOCV | Documentation (Independent) | Yes
 DOMA | Domain | Yes
 DTEL | Data Element | Yes
 ECAT | eCATT Test Script | [#163](https://github.com/larshp/abapGit/issues/163)
