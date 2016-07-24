@@ -29,7 +29,7 @@ NROB | Number Range Objects | Yes
 PARA | SPA/GPA Parameters | Yes
 PDTS | Standard Task | [#153](https://github.com/larshp/abapGit/issues/153)
 PDWS | Workflow templates | [#154](https://github.com/larshp/abapGit/issues/154)
-PINF | Package interface | [#293](https://github.com/larshp/abapGit/issues/293)
+PINF | Package interface | Yes
 PROG | Program | Yes
 SFBF | Business Function + Assignment | Yes
 SFBS | Business Function Set + Assignment | Yes
