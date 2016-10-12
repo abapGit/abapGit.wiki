@@ -8,7 +8,7 @@ Steps:
 
 4. clone the repository using abapGit, into the package that should be backed up(note abapGit does not delete objects in the package)
 
-5. enable write protection
+5. enable write protection, https://github.com/larshp/abapGit/wiki/Write-protected-repository
 
 6. test backup by staging + commit + pushing from abapGit manually
 
