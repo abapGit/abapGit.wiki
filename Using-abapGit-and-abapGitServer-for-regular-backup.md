@@ -6,7 +6,7 @@ Steps:
 
 3. create repository in abapGitServer via the web interface
 
-4. clone the repository using abapGit, into the package that should be backed up(note abapGit does not delete objects in the package)
+4. clone the repository using abapGit, into the package that should be backed up. abapGit will not delete any objects in the package
 
 5. enable write protection, https://github.com/larshp/abapGit/wiki/Write-protected-repository
 
