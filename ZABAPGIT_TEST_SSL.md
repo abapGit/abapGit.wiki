@@ -34,6 +34,8 @@ FORM run.
       OTHERS                     = 4 ).
   IF sy-subrc <> 0.
     WRITE: / 'Error', sy-subrc.
+    MESSAGE ID sy-msgid TYPE sy-msgty NUMBER sy-msgno WITH sy-msgv1 sy-msgv2 sy-msgv3 sy-msgv4.
+* also check transaction SMICM -> Goto -> Trace File -> Display End
     RETURN.
   ENDIF.
 
