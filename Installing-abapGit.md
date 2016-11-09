@@ -30,8 +30,7 @@ To use the online feature, SSL must be setup. Offline projects will work behind 
 1. Install the certificates in STRUST transaction under "SSL System Client SSL Client (Anonymous)"
 * Click on the Change button
 * In the third box, Certificate, click on the bottom-left button "Import certificate" and upload all the downloaded certificates
-2. If NetWeaver Release 7.01 or lower
-* Restart ICM using transaction SMICM
+* Save
 
 Report [ZABAPGIT_TEST_SSL](https://github.com/larshp/abapGit/wiki/ZABAPGIT_TEST_SSL) can be used to verify that the connection works.
 
