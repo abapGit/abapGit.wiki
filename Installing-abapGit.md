@@ -7,19 +7,31 @@ To use the online feature, SSL must be setup. Offline projects will work behind 
 
 ## STRUST/SSL setup(online projects only) ##
 
-##### Option a) #####
-1. Goto github, find the certificate that it is using
-2. Download certificate from https://www.digicert.com/digicert-root-certificates.htm
+##### Option A - Chrome #####
 
-##### Option b) #####
+1. On chrome, go to https://github.com
+2. Click on the locker near the address bar, then click on "Details"
+3. The developer tools will open at the Security tab. Click on "View certificate"
+4. Go to the "Details" tab and click on "Copy to file..." to export to a .CER file
+5. Open the "Certification path" tab and navigate to the parent node at the tree, do this until the root
+
+
+##### Option B - Firefox #####
 1. Use Firefox to go to https://github.com
 2. Click on the lock icon and then "More Information ..." and there "View Certificate"
 3. Switch to the Details Tab and choose the first certificate of the tree and click Export
 4. Do the same for the next certificate in the tree
 
+##### Option C #####
+1. Goto github, find the certificate that it is using
+2. Download certificate from https://www.digicert.com/digicert-root-certificates.htm
+
 ##### Then continue here #####
-1. Install the certificates in STRUST under "SSL System Client SSL Client (Anonymous)"
-2. Restart ICM using transaction SMICM (NetWeaver Release 7.01 or lower)
+1. Install the certificates in STRUST transaction under "SSL System Client SSL Client (Anonymous)"
+* Click on the Change button
+* In the third box, Certificate, click on the bottom-left button "Import certificate" and upload all the downloaded certificates
+2. If NetWeaver Release 7.01 or lower
+* Restart ICM using transaction SMICM
 
 Report [ZABAPGIT_TEST_SSL](https://github.com/larshp/abapGit/wiki/ZABAPGIT_TEST_SSL) can be used to verify that the connection works.
 
