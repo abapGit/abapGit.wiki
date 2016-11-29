@@ -28,10 +28,14 @@ To use the online feature, SSL must be setup. Offline projects will work behind 
 
 ##### Then continue here #####
 1. Install the certificates in STRUST transaction:
-  * Click on the Change button
-  * Open "SSL System Client SSL Client (Anonymous)" folder
-  * In the third box, Certificate, click on the bottom-left button "Import certificate" and upload all the downloaded certificates
-  * Save
+* Click on the Change button
+* Open "SSL System Client SSL Client (Anonymous)" folder
+* In the third box, Certificate, click on the bottom-left button "Import certificate" and upload all the downloaded certificates
+* Save
+
+![](http://i.imgur.com/qnOBzBN.png)
+
+
 
 Report [ZABAPGIT_TEST_SSL](https://github.com/larshp/abapGit/wiki/ZABAPGIT_TEST_SSL) can be used to verify that the connection works.
 
