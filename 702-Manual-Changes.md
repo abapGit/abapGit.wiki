@@ -11,3 +11,8 @@ and
         controller_exceptions        = rs_controller-controller_exceptions
         controller_exception_texts   = rs_controller-controller_exception_texts
 ```
+and
+```abap
+      SORT <ls_meta>-controller_exceptions.
+      SORT <ls_meta>-controller_exception_texts.
+```
