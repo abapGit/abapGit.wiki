@@ -1,8 +1,6 @@
 ## ABAP Report ##
 Copy the [ABAP code](http://larshp.github.io/abapGit/build/zabapgit.txt) into new report via SE38 or SE80. To update abapGit to a newer version, replace the code in the report with the most recent.
 
-In case of activation errors on 702 see https://github.com/larshp/abapGit/wiki/702-Manual-Changes
-
 To use the online feature, SSL must be setup. Offline projects will work behind firewalls and without SSL.
 
 ## STRUST/SSL setup(online projects only) ##
