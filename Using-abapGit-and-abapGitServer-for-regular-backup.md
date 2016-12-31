@@ -12,7 +12,8 @@ Steps:
 
 6. test backup by staging + commit + pushing from abapGit manually
 
-7. configure "background mode" for repository, Advanced -> Background mode. Set to "Automatic push", enter username and password(note: password will be stored in clear text). Future enhancement: https://github.com/larshp/abapGitServer/issues/31
+7. configure "background mode" for repository, Advanced -> Background mode. Set to "Automatic push", enter username and password(note: password will be stored in clear text). 
+If abapGit and abapGitServer runs on the same ABAP server, then no password is required, as it will automatically use logon tickets.
 
 8. on the background mode page: click "Run background logic" to test the setup works
 
