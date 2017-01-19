@@ -43,9 +43,9 @@ Also see blogs
 The certificate list should end up looking something like this:
 ![STRUST!](img/strust.png)
 
-## STRUST/SSL setup(online projects only) ##
+## Proxy setup(online projects only) ##
 If your server is behind a proxy, it can be configured under Advanced -> Settings,
-![STRUST!](img/strust.png)
+![STRUST!](img/proxy.png)
 
 ## Done ##
 Run report
