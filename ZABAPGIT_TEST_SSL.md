@@ -35,16 +35,13 @@ FORM run.
       http_communication_failure = 1
       http_invalid_state         = 2
       http_processing_failed     = 3
-      OTHERS                     = 4
-  ).
-
+      OTHERS                     = 4 ).
   IF sy-subrc <> 0.
     WRITE: / 'Error Number', sy-subrc.
     MESSAGE ID sy-msgid TYPE sy-msgty NUMBER sy-msgno WITH sy-msgv1 sy-msgv2 sy-msgv3 sy-msgv4.
     li_client->get_last_error(
       IMPORTING
-        message        = lv_error_message
-    ).
+        message = lv_error_message ).
     WRITE: / `Error message: ` && lv_error_message.
     WRITE: / 'Also check transaction SMICM -> Goto -> Trace File -> Display End'.
     RETURN.
