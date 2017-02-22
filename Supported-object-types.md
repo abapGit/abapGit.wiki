@@ -42,7 +42,7 @@ SPLO | Format Types | Yes
 SRFC | RFC Service | [#155](https://github.com/larshp/abapGit/issues/155)
 SSFO | SAP Smart Form | Yes
 SSST | SAP Smart Style | Yes
-SFPI | Form Object: Interface | [#99](https://github.com/larshp/abapGit/issues/99)
+SFPI | Form Object: Interface | Yes
 SFPF | Form Object: Form | [#98](https://github.com/larshp/abapGit/issues/98)
 SHMA | Shared Objects: Defined Area Attributes | [#85](https://github.com/larshp/abapGit/issues/85)
 SMIM | Info Object from the MIME Repository | Yes
