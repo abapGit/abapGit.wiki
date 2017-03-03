@@ -43,7 +43,7 @@ SRFC | RFC Service | [#155](https://github.com/larshp/abapGit/issues/155)
 SSFO | SAP Smart Form | Yes
 SSST | SAP Smart Style | Yes
 SFPI | Form Object: Interface | Yes
-SFPF | Form Object: Form | [#98](https://github.com/larshp/abapGit/issues/98)
+SFPF | Form Object: Form | Yes
 SHMA | Shared Objects: Defined Area Attributes | [#85](https://github.com/larshp/abapGit/issues/85)
 SMIM | Info Object from the MIME Repository | Yes
 SPRX | Proxy Object | [#87](https://github.com/larshp/abapGit/issues/87)
