@@ -1,18 +1,18 @@
 Steps:
 
-1. install abapGit
+1. Install abapGit
 
-2. use abapGit to install abapGitServer
+2. Use abapGit to install abapGitServer
 
-3. create repository in abapGitServer via the web interface
+3. Create repository in abapGitServer via the web interface
 
-4. clone the repository using abapGit, into the package that should be backed up. abapGit will not delete any objects in the package
+4. Clone the repository using abapGit, into the package that should be backed up. abapGit will not delete any objects in the package
 
-5. enable write protection, https://github.com/larshp/abapGit/wiki/Write-protected-repository
+5. Enable write protection, see https://github.com/larshp/abapGit/wiki/Write-protected-repository
 
-6. test backup by staging + commit + pushing from abapGit manually
+6. Test backup by staging + commit + pushing from abapGit manually
 
-7. configure "background mode" for repository, Advanced -> Background mode. 
+7. Configure "background mode" for repository, Advanced -> Background mode. 
 
 7a. Set to "Automatic push", 
 
@@ -20,6 +20,6 @@ Steps:
 
 7c. Set commit author = "Automatic" this will find the user which last changed the objects and use these in the commits.
 
-8. on the background mode page: click "Run background logic" to test the setup works
+8. On the background mode page: click "Run background logic" to test the setup works
 
-9. configure ZABAPGIT to run as background job(SM36/SM37). Note: a dummy variant has to be created for the program, use SE38 to create the variant, values in the variant are not used for anything in background mode.
+9. Configure ZABAPGIT to run as background job(SM36/SM37). Note: a dummy variant has to be created for the program, use SE38 to create the variant, values in the variant are not used for anything in background mode.
