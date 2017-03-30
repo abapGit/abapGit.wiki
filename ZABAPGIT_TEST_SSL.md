@@ -29,6 +29,12 @@ FORM run.
     IMPORTING
       client        = li_client ).
 
+* enter username and password for proxy authentication if needed
+*  li_client->authenticate(
+*    proxy_authentication = abap_true
+*    username             = ''
+*    password             = '' ).
+
   li_client->send( ).
   li_client->receive(
     EXCEPTIONS
