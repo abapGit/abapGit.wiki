@@ -60,7 +60,7 @@ VCLS | View cluster | Yes
 VIEW | View | Yes
 W3HT | Web Reporting/Internet Transaction Server HTML Templates | Yes
 W3MI | Web Reporting/Internet Transaction Server MIME Types(binary | Yes
-WAPA | BSP (Business Server Pages) Application | [#12](https://github.com/larshp/abapGit/issues/12)
+WAPA | BSP (Business Server Pages) Application | Yes
 WDCA | Web Dynpro Application Configuration | [#79](https://github.com/larshp/abapGit/issues/79)
 WDCC | Web Dynpro Component Configuration | [#78](https://github.com/larshp/abapGit/issues/78)
 WDYA | Web Dynpro Application | Yes
