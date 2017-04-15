@@ -18,7 +18,7 @@ ENHO | Enhancement Implementation | Partial [#113](https://github.com/larshp/aba
 ENHS | Enhancement Spot | Yes
 ENQU | Lock Object | Yes
 FORM | SAPscript form | [#39](https://github.com/larshp/abapGit/issues/39)
-FUGR | Function Group | Partial [#15](https://github.com/larshp/abapGit/issues/15)
+FUGR | Function Group | Yes
 IAMU | Language-Independent IAC Binary Data | [#81](https://github.com/larshp/abapGit/issues/81)
 IARP | Parameters of IAC Language Resource | Yes
 IASP | Parameters of an IAC service | Yes
