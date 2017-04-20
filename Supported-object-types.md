@@ -32,8 +32,8 @@ PDTS | Standard Task | [#153](https://github.com/larshp/abapGit/issues/153)
 PDWS | Workflow templates | [#154](https://github.com/larshp/abapGit/issues/154)
 PINF | Package interface | Yes
 PROG | Program | Yes
-SAMC | ABAP Messaging Channels | [#715](https://github.com/larshp/abapGit/issues/715)
-SAPC | ABAP Push Channels | [#715](https://github.com/larshp/abapGit/issues/715)
+SAMC | ABAP Messaging Channels | Yes
+SAPC | ABAP Push Channels | Yes
 SFBF | Business Function + Assignment | Yes
 SFBS | Business Function Set + Assignment | Yes
 SFSW | Switch + Assignment of Objects to the Switch | Yes
