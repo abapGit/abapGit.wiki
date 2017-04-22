@@ -30,3 +30,6 @@ SAP Inside Track Ballerup, May 6th
 
 Mastering SAP Technologies, Melbourne, May 23rd
 -Graham Robinson
+
+SAP Teched Las Vegas
+-Graham Robinson
