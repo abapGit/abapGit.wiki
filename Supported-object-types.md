@@ -6,6 +6,7 @@ AUTH | Authorization Check Fields | Yes
 BOBF | BOPF: Business Object Model | [Plugin](https://github.com/larshp/abapGit-Plugins)
 CLAS | Class (ABAP Objects) | Yes
 CMOD | Customer enhancement projects | [#151](https://github.com/larshp/abapGit/issues/151)
+DCLS | ABAP Data Control Language Sources | [#726](https://github.com/larshp/abapGit/issues/726)
 DDLS | Data Definition Language Source | Yes
 DOCT | General Text | Yes
 DOCV | Documentation (Independent) | Yes
