@@ -6,7 +6,7 @@ AUTH | Authorization Check Fields | Yes
 BOBF | BOPF: Business Object Model | [Plugin](https://github.com/larshp/abapGit-Plugins)
 CLAS | Class (ABAP Objects) | Yes
 CMOD | Customer enhancement projects | [#151](https://github.com/larshp/abapGit/issues/151)
-DCLS | ABAP Data Control Language Sources | [#726](https://github.com/larshp/abapGit/issues/726)
+DCLS | ABAP Data Control Language Sources | Yes
 DDLS | Data Definition Language Source | Yes
 DOCT | General Text | Yes
 DOCV | Documentation (Independent) | Yes
@@ -50,7 +50,7 @@ SFPF | Form Object: Form | Yes
 SHMA | Shared Objects: Defined Area Attributes | [#85](https://github.com/larshp/abapGit/issues/85)
 SMIM | Info Object from the MIME Repository | Yes
 SPRX | Proxy Object | [#87](https://github.com/larshp/abapGit/issues/87)
-STYL | SAPscript style | [#80](https://github.com/larshp/abapGit/issues/80)
+STYL | SAPscript style | Yes
 SUSC | Authorization object class | Yes
 SUSO | Authorization object | Yes
 SXCI | Business Add-Ins - Implementations | [#156](https://github.com/larshp/abapGit/issues/156)
