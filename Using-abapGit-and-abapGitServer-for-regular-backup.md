@@ -2,7 +2,7 @@ Steps:
 
 1. Install abapGit
 
-2. Use abapGit to install abapGitServer
+2. Use abapGit to install [abapGitServer](https://github.com/larshp/abapGitServer)
 
 3. Create repository in abapGitServer via the web interface
 
