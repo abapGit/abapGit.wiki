@@ -25,7 +25,7 @@
 [First look at ABAPGit & ideas on a feature](https://themanmountain.github.io/2017/04/19/first_look_at_abapgit.html)
 -Alex Cook
 
-SAP Inside Track Ballerup, May 6th
+[https://larshp.github.io/sitbal2017/](SAP Inside Track Ballerup), May 6th
 -Lars Hvam
 
 Mastering SAP Technologies, Melbourne, May 23rd
