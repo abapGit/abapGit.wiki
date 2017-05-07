@@ -28,6 +28,9 @@
 [SAP Inside Track Ballerup](https://larshp.github.io/sitbal2017/), May 6th
 -Lars Hvam
 
+[ABAP – Using git for safety and transparency](https://blogs.sap.com/2017/05/07/abap-using-git-for-safety-and-transparency/)
+-Lars Hvam
+
 Mastering SAP Technologies, Melbourne, May 23rd
 -Graham Robinson
 
