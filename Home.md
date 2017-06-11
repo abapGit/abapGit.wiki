@@ -1,3 +1,3 @@
 moved to http://larshp.github.io/abapGit/
 
-(wiki will later be disabled)
+(wiki will be disabled sometime in the future)
