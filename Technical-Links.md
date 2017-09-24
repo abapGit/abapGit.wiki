@@ -1,1 +1,0 @@
-moved to http://larshp.github.io/abapGit/other-technical-links.html
